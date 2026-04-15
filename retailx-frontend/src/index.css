@@ -1,0 +1,75 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+/* Ensure the SweetAlert container is on top of everything */
+.swal2-container {
+  z-index: 99999 !important;
+}
+
+/* Force the actions container to be visible */
+.swal2-actions {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 12px !important;
+  margin-top: 2rem !important;
+}
+
+/* Luxury Black Confirm Button */
+.swal2-styled.swal2-confirm {
+  display: inline-flex !important;
+  align-items: center !important;
+  background-color: #0f172a !important; /* Slate-900 */
+  color: #ffffff !important;
+  padding: 14px 32px !important;
+  border-radius: 16px !important; /* Matches your 2xl/3xl theme */
+  font-weight: 900 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.1em !important;
+  font-size: 12px !important;
+  border: none !important;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1) !important;
+  transition: all 0.2s ease !important;
+}
+
+.swal2-styled.swal2-confirm:hover {
+  background-color: #059669 !important; /* Emerald-600 */
+  transform: translateY(-2px) !important;
+}
+
+/* Minimalist Cancel Button */
+.swal2-styled.swal2-cancel {
+  display: inline-flex !important;
+  background-color: #f1f5f9 !important; /* Slate-100 */
+  color: #64748b !important; /* Slate-500 */
+  padding: 14px 32px !important;
+  border-radius: 16px !important;
+  font-weight: 900 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.1em !important;
+  font-size: 12px !important;
+  border: none !important;
+}
+
+/* Fix for potential 'hidden' issues */
+.swal2-confirm, .swal2-cancel {
+  visibility: visible !important;
+  opacity: 1 !important;
+}
+
+.prose ul {
+  list-style-type: disc;
+  padding-left: 1.25rem;
+}
+.prose ol {
+  list-style-type: decimal;
+  padding-left: 1.25rem;
+}
+.prose strong {
+  font-weight: 700;
+}
+.prose p {
+  margin-bottom: 0.5rem;
+}
